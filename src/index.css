@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  .dashboard-theme-dark {
+    --panel-bg: #18181c;
+    --panel-bg-soft: #111114;
+    --panel-border: #222228;
+    --text-primary: #ffffff;
+    --text-muted: #9e9e9e;
+    --focus-accent: #ffffff;
+    --input-bg: #18181c;
+    --input-border: #222228;
+    --input-focus: #404047;
+    --button-secondary-hover: #222228;
+    --button-secondary-hover-text: #ffffff;
+    --button-dark-hover: #1a1a1f;
+  }
+
+  .dashboard-theme-light {
+    --panel-bg: #ffffff;
+    --panel-bg-soft: #f8f8fa;
+    --panel-border: #d7d7dc;
+    --text-primary: #111113;
+    --text-muted: #51515a;
+    --focus-accent: #6d28d9;
+    --input-bg: #ffffff;
+    --input-border: #d7d7dc;
+    --input-focus: #b9b9c1;
+    --button-secondary-hover: #eee7ff;
+    --button-secondary-hover-text: #6d28d9;
+    --button-dark-hover: #27272f;
+  }
+
+  input[type="search"]::-webkit-search-cancel-button {
+    cursor: pointer;
+  }
+
+  input[type="search"]::-ms-clear {
+    cursor: pointer;
+  }
+}
