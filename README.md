@@ -6,7 +6,7 @@ A **modern SaaS web application** featuring a carefully implemented **Figma-base
 
 ## Live Demo
 
-[Live Demo (Coming Soon)](https://your-live-demo-link-here.com)
+[Live Demo (https://saas-landing-dashboard.vercel.app/)
 
 ---
 
